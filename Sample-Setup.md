@@ -20,7 +20,7 @@ Example Env variable I have it in my configuration:
 SPARKY_FITNESS_DB_NAME=sparkyfitness_db
 SPARKY_FITNESS_DB_USER=sparky
 SPARKY_FITNESS_DB_PASSWORD=password
-SPARKY_FITNESS_FRONTEND_URL=https://fitness.rithurockstar.com
+SPARKY_FITNESS_FRONTEND_URL=https://fitness.domain.com
 SPARKY_FITNESS_LOG_LEVEL=INFO
 NODE_ENV=production
 TZ=Etc/UTC
