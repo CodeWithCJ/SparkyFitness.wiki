@@ -8,10 +8,13 @@ Update your server URL and API key (generate from Settings Menu).
 
 URL: https:domain.com/api/health-data
 
-API_Key:  MyAPIKey123123123123123123123123123
-Bearer MyAPIKey123123123123123123123123123
+Your_APIKey:  MyAPIKey123123123123123123123123123
 
-Note: It should have "Bearer<space>API_Key". Otherwise it won't work.
+Generate API key from Settings. You should also configured encryption key and pass that as env variable. Refer example env file. Otherwise you won't be able to generate it. 
+
+Note: It should be "Bearer SPACE Your_APIKey ". Otherwise it won't work.
+
+E.g. Bearer MyAPIKey123123123123123123123123123
 
 
 
