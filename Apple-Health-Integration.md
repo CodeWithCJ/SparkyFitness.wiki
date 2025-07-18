@@ -42,3 +42,14 @@ Bearer MyAPIKey123123123123123123123123123
 
 
 ![image](https://github.com/user-attachments/assets/894b0c88-b4ac-42a4-a046-6d910dcd39ca)
+
+
+If you are using smartwatch or multiple device linked to your account, you will need to choose correct device using below steps. Otherwise Apple Shortcut could send duplicate step count from all your devices.
+
+* Click on "Add Filter"
+* Click on "Value" and choose "Source"
+* Select your Apple Device you want to sync with SparkyFitness. 
+In below example, "Sparky Phone" is my iPhone
+
+<img width="946" height="2048" alt="image" src="https://github.com/user-attachments/assets/fba4de8a-66f3-4997-95a0-bf1d736987da" />
+
