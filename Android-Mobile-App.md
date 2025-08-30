@@ -1,5 +1,5 @@
 Download APK:
-https://github.com/CodeWithCJ/SparkyFitness/raw/refs/heads/main/SparkyFitnessMobile/installations/SparkyFitness.apk
+https://github.com/CodeWithCJ/SparkyFitness/raw/refs/heads/main/SparkyFitnessMobile/installations/SparkyFitness%20v0.02.apk
 
 🔗 Server URL (current release): https://domain.com/api
 🔑 API Key: Generate from web
