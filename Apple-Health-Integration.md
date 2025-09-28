@@ -51,6 +51,8 @@ If you are using smartwatch or multiple device linked to your account, you will 
 In below example, "Sparky Phone" is my iPhone
 
 
-<img width="225" height="500" alt="image" src="https://github.com/user-attachments/assets/78d9949b-2c0a-46eb-beb9-92f5ac08551b" />
+
+<img width="225" height="500" alt="image" src="https://github.com/user-attachments/assets/4b8617ad-9e4b-492e-89a9-78a3da90eec4" />
+
 
 
