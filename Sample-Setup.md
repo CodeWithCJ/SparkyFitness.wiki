@@ -13,6 +13,10 @@ Here 192.168.1.111 is the IP address of my server. 3004 is front end port.
 ![image](https://github.com/user-attachments/assets/a08a7636-50f9-4a42-b9f0-de620748a466)
 
 
+<img width="550" height="600" alt="image" src="https://github.com/user-attachments/assets/6a4c0adc-fcb7-4d6c-9662-42974335d6cb" />
+
+
+
 Example Env variable I have it in my configuration:
 
 <pre>
