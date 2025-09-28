@@ -11,7 +11,7 @@ Use the link below to create the iOS Shortcut:
 1. Update the Shortcut with your server URL and API key. You can generate the API key from the app’s **Settings** menu.
 
 ```
-URL: https://your-domain.com/api/health-data
+URL: https://your-domain.com/health-data
 API Key: MyAPIKey123123123123123123123123123
 ```
 
@@ -41,7 +41,6 @@ Bearer MyAPIKey123123123123123123123123123
 > ⚠️ Make sure there is a **space** between `Bearer` and the API key. Without it, the request will fail.
 
 
-![image](https://github.com/user-attachments/assets/894b0c88-b4ac-42a4-a046-6d910dcd39ca)
 
 
 If you are using smartwatch or multiple device linked to your account, you will need to choose correct device using below steps. Otherwise Apple Shortcut could send duplicate step count from all your devices.
@@ -51,5 +50,7 @@ If you are using smartwatch or multiple device linked to your account, you will 
 * Select your Apple Device you want to sync with SparkyFitness. 
 In below example, "Sparky Phone" is my iPhone
 
-<img width="946" height="2048" alt="image" src="https://github.com/user-attachments/assets/fba4de8a-66f3-4997-95a0-bf1d736987da" />
+
+<img width="225" height="500" alt="image" src="https://github.com/user-attachments/assets/78d9949b-2c0a-46eb-beb9-92f5ac08551b" />
+
 
