@@ -1,4 +1,12 @@
-Download APK:
+# Option1: Play Store - Closed Testing
+* Join the google group 
+https://groups.google.com/g/sparkyfitness
+* Then you will get access to Closed testing
+https://play.google.com/store/apps/details?id=org.SparkyApps.SparkyFitnessMobile
+
+Alternatively, every release will have latest version of the android app.
+
+# Option2: Download APK from Github:
 https://github.com/CodeWithCJ/SparkyFitness/releases
 
 ```
