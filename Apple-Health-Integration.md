@@ -1,4 +1,9 @@
-## 📲 Create a Shortcut
+# Option1: Testflight
+* Download Testlight from App store
+* Install iPhone app using below link.
+https://testflight.apple.com/join/9Yz8PzpR
+
+# Option2: 📲 iPhone Shortcut Method - may not work with new releases
 
 Use the link below to create the iOS Shortcut:
 
