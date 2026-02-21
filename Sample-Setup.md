@@ -50,7 +50,7 @@ services:
       - sparkyfitness-network # Use the new named network
     restart: always
     #extra_hosts:
-    #  - "auth.rithurockstar.com:10.0.0.10"   # internal IP of Authentik OR host IP
+    #  - "auth.domain.com:10.0.0.10"   # internal IP of Authentik OR host IP
     volumes:
       - /mnt/eHDD/SparkyApps/sparkyfitness/backups:/app/SparkyFitnessServer/backup # Mount volume for backups
       - /mnt/eHDD/SparkyApps/sparkyfitness/uploads:/app/SparkyFitnessServer/uploads # Mount volume for backups
