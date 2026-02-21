@@ -99,7 +99,7 @@ My Env Variable Setup
 SPARKY_FITNESS_DB_NAME=sparkyfitness_db
 SPARKY_FITNESS_DB_USER=sparky
 SPARKY_FITNESS_DB_PASSWORD=password
-SPARKY_FITNESS_FRONTEND_URL=https://fit.rithurockstar.com
+SPARKY_FITNESS_FRONTEND_URL=https://fit.domain.com
 SPARKY_FITNESS_LOG_LEVEL=ERROR
 NODE_ENV=production
 TZ=Etc/UTC
