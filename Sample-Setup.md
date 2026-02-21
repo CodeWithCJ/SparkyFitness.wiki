@@ -6,6 +6,9 @@ services:
   sparkyfitness-db:
     image: postgres:15-alpine
     container_name: postgres15-alpine
+    ports:
+      - "5434:5432"
+    
     restart: always
     environment:
       POSTGRES_DB: ${SPARKY_FITNESS_DB_NAME}
@@ -20,6 +23,7 @@ services:
     image: codewithcj/sparkyfitness_server:${SPARKY_VERSION} # Use pre-built image
     container_name: sparkyfitness-server
     environment:
+      BETTER_AUTH_TRUST_HOST: "true"
       SPARKY_FITNESS_LOG_LEVEL: ${SPARKY_FITNESS_LOG_LEVEL}
       SPARKY_FITNESS_DB_USER: ${SPARKY_FITNESS_DB_USER}
       SPARKY_FITNESS_DB_HOST: sparkyfitness-db # Use the service name 'sparkyfitness-db' for inter-container communication
@@ -30,8 +34,9 @@ services:
       SPARKY_FITNESS_DB_PORT: 5432
       SPARKY_FITNESS_API_ENCRYPTION_KEY: ${SPARKY_FITNESS_API_ENCRYPTION_KEY}
       SPARKY_FITNESS_SERVER_PORT: 3010
-      JWT_SECRET: ${JWT_SECRET}
+      BETTER_AUTH_SECRET : ${BETTER_AUTH_SECRET}
       SPARKY_FITNESS_FRONTEND_URL: ${SPARKY_FITNESS_FRONTEND_URL}
+      BETTER_AUTH_URL: ${SPARKY_FITNESS_FRONTEND_URL}
       SPARKY_FITNESS_ADMIN_EMAIL: ${SPARKY_FITNESS_ADMIN_EMAIL}
       NODE_ENV: ${NODE_ENV} # Ensure NODE_ENV is passed to the backend service
       GARMIN_MICROSERVICE_URL: http://sparkyfitness-garmin:8000
@@ -44,6 +49,8 @@ services:
     networks:
       - sparkyfitness-network # Use the new named network
     restart: always
+    #extra_hosts:
+    #  - "auth.rithurockstar.com:10.0.0.10"   # internal IP of Authentik OR host IP
     volumes:
       - /mnt/eHDD/SparkyApps/sparkyfitness/backups:/app/SparkyFitnessServer/backup # Mount volume for backups
       - /mnt/eHDD/SparkyApps/sparkyfitness/uploads:/app/SparkyFitnessServer/uploads # Mount volume for backups
@@ -54,8 +61,12 @@ services:
   sparkyfitness-frontend:
     image: codewithcj/sparkyfitness:${SPARKY_VERSION} # Use pre-built image
     container_name: sparkyfitness-frontend
-    environment:
+    #volumes:
+    #  - /mnt/eHDD/SparkyApps/sparkyfitness/nginx/nginx.conf:/etc/nginx/templates/default.conf.template
+    environment:   
+      SPARKY_FITNESS_SERVER_HOST: sparkyfitness-server
       SPARKY_FITNESS_SERVER_PORT: 3010
+      SPARKY_FITNESS_FRONTEND_URL: ${SPARKY_FITNESS_FRONTEND_URL}
     ports:
       - "3004:80" # Map host port 8080 to container port 80 (Nginx)
     networks:
@@ -80,6 +91,7 @@ services:
 networks:
   sparkyfitness-network:
     driver: bridge
+
 ```
 
 My Env Variable Setup 
@@ -87,22 +99,23 @@ My Env Variable Setup
 SPARKY_FITNESS_DB_NAME=sparkyfitness_db
 SPARKY_FITNESS_DB_USER=sparky
 SPARKY_FITNESS_DB_PASSWORD=password
-SPARKY_FITNESS_FRONTEND_URL=https://fitness.domain.com
-SPARKY_FITNESS_LOG_LEVEL=DEBUG
+SPARKY_FITNESS_FRONTEND_URL=https://fit.rithurockstar.com
+SPARKY_FITNESS_LOG_LEVEL=ERROR
 NODE_ENV=production
 TZ=Etc/UTC
-SPARKY_FITNESS_API_ENCRYPTION_KEY=My_64_hex_key
-JWT_SECRET=My_64_hex_key
+SPARKY_FITNESS_API_ENCRYPTION_KEY=******
+BETTER_AUTH_SECRET=******=
 SPARKY_FITNESS_ADMIN_EMAIL=myemail@gmail.com
 SPARKY_FITNESS_EMAIL_HOST=smtp.gmail.com
 SPARKY_FITNESS_EMAIL_PORT=587
 SPARKY_FITNESS_EMAIL_SECURE=false
 SPARKY_FITNESS_EMAIL_USER=myemail@gmail.com
-SPARKY_FITNESS_EMAIL_PASS=smtp_password_not_your_email_password
+SPARKY_FITNESS_EMAIL_PASS=******
 SPARKY_FITNESS_EMAIL_FROM=myemail@gmail.com
 SPARKY_VERSION=latest
-SPARKY_FITNESS_APP_DB_USER=sparky_app
+SPARKY_FITNESS_APP_DB_USER=sparky_asd
 SPARKY_FITNESS_APP_DB_PASSWORD=password
+SPARKY_FITNESS_DB_PORT=5434
 ```
 
 NGINX Proxy Manager
