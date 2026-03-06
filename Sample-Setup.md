@@ -23,7 +23,6 @@ services:
     image: codewithcj/sparkyfitness_server:${SPARKY_VERSION} # Use pre-built image
     container_name: sparkyfitness-server
     environment:
-      BETTER_AUTH_TRUST_HOST: "true"
       SPARKY_FITNESS_LOG_LEVEL: ${SPARKY_FITNESS_LOG_LEVEL}
       SPARKY_FITNESS_DB_USER: ${SPARKY_FITNESS_DB_USER}
       SPARKY_FITNESS_DB_HOST: sparkyfitness-db # Use the service name 'sparkyfitness-db' for inter-container communication
