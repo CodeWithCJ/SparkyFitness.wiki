@@ -2,7 +2,7 @@
 * Join the google group 
 https://groups.google.com/g/sparkyfitness
 * Then you will get access to Closed testing
-https://play.google.com/store/apps/details?id=org.SparkyApps.SparkyFitnessMobile
+https://play.google.com/store/apps/details?id=com.SparkyApps.SparkyFitnessMobile
 
 Alternatively, every release will have latest version of the android app.
 
