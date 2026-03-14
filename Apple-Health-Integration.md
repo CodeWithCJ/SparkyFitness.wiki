@@ -1,3 +1,5 @@
+Mobile App requires HTTPS. Though support for self-signed certificate has been added, not tested for every release.
+
 # Option1: Testflight
 * Download Testlight from App store
 * Install iPhone app using below link.
