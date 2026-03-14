@@ -1,3 +1,5 @@
+Mobile App requires HTTPS. Though support for self-signed certificate has been added, not tested for every release.
+
 # Option1: Play Store - Closed Testing
 * Join the google group 
 https://groups.google.com/g/sparkyfitness
