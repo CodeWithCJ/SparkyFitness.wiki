@@ -5,7 +5,12 @@ Mobile App requires HTTPS. Though support for self-signed certificate has been a
 * Install iPhone app using below link.
 https://testflight.apple.com/join/9Yz8PzpR
 
-# Option2: 📲 iPhone Shortcut Method - may not work with new releases
+# Option2
+Download from App store. Due to apple approval process, it might have older version. If you require lates features, use the Tesflight version.
+
+https://apps.apple.com/app/sparkyfitness/id6757314392
+
+# Option3: 📲 iPhone Shortcut Method - may not work with new releases
 
 Use the link below to create the iOS Shortcut:
 
